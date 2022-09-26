@@ -14,5 +14,6 @@ Download Titan on [GitHub](https://github.com/antoniogarmendia/titan) site.
 You can also find some [examples](https://github.com/antoniogarmendia/titan/tree/main/titan.project/samples).
 
 ## Publications
+* Elena Gómez-Martínez, Esther Guerra, Juan de Lara: **Analysing Product Lines of Concurrent Systems with Coloured Petri Nets**. The 34th International Conference on Software Engineering and Knowledge Engineering, (SEKE 2022): 118-123. DOI: [https://doi.org/10.1007/978-3-662-63079-2_2](https://doi.org/10.18293/SEKE2022-015)
 * Elena Gómez-Martínez, Juan de Lara, Esther Guerra: **Extensible Structural Analysis of Petri Net Product Lines**. Trans. Petri Nets Other Model. Concurr. 15: 27-49 (2021). DOI: [https://doi.org/10.1007/978-3-662-63079-2_2](https://doi.org/10.1007/978-3-662-63079-2_2)
 * Elena Gómez-Martínez, Juan de Lara, Esther Guerra: **Towards Extensible Structural Analysis of Petri Net Product Lines**. PNSE@Petri Nets/ACSD 2019: 37-46. [pdf](http://ceur-ws.org/Vol-2424/paper3.pdf) 
